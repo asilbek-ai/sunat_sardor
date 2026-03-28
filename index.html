@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs flex justify-between gap-4 mt-5 items-center mx-auto">
+
+        <div class="flex gap-6 items-center ">
+            <div>
+                <img src="./img/Frame 2.png">
+            </div>
+            <div class="md:block hidden">
+                <p class="font-normal text-xs text-[#7E8290]">
+                    Межкомнатные, входные <br> двери и фурнитура к ним
+                </p>
+            </div>
+        </div>
+        <div class="lg:flex lg:block hidden items-center gap-2">
+            <i class="fa-solid fa-location-dot text-[#292D32]"></i>
+            <div>
+                <p class="font-normal text-sm  text-[#F85B18]">
+                    г. Волгоград
+                </p>
+                <p class="font-normal text-sm  text-[#313440]">
+                    ул. Каннуникова д 6/1
+                </p>
+            </div>
+        </div>
+        <div class="lg:block lg:flex hidden items-center gap-2">
+            <div class="bg-[#313440] inline-block rounded-full p-1 px-1.5">
+                <i class="fa-solid fa-phone text-[#FFFFFF]"></i>
+            </div>
+            <div>
+                <p class="font-normal text-sm  text-[#7E8290]">
+                    Звоните прямо сейчас:
+                </p>
+                <p class="font-semibold text-xl  text-[#313440]">
+                    +7 (844) 225-03-00
+                </p>
+            </div>
+        </div>
+        <div class="gap-4  justify-center items-center flex">
+            <div>
+                <div class="text-end relative p-1 ">
+                    <div class="bg-[#F85B18] inline-block absolute left-6  px-1.5 p-0.5 rounded-full">
+                        <p class="font-normal text-xs text-[#FFFFFF]">
+                            1
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#F1F1F2] rounded-full inline-block px-2 p-1">
+                    <i class="fa-solid fa-star text-[#CBCBD1]"></i>
+                </div>
+            </div>
+            <div>
+                <div class="text-end relative p-1 ">
+                    <div class="bg-[#F85B18] inline-block absolute left-6  px-1.5 p-0.5 rounded-full">
+                        <p class="font-normal text-xs text-[#FFFFFF]">
+                            1
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#F1F1F2] rounded-full inline-block px-2 p-1">
+                    <i class="fa-solid fa-chart-simple text-[#CBCBD1]"></i>
+                </div>
+            </div>
+            <div>
+                <div class="text-end relative p-1 ">
+                    <div class="bg-[#F85B18] inline-block absolute left-6  px-1.5 p-0.5 rounded-full">
+                        <p class="font-normal text-xs text-[#FFFFFF]">
+                            1
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#313440] rounded-full inline-block px-1.5 p-1">
+                    <i class="fa-solid fa-cart-shopping text-white"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header -->
+
+    <div
+        class="lg:max-w-7xl bg-[#F4F4F5] p-2 md:max-w-2xl max-w-2xs rounded-lg md:flex justify-between flex lg:grid grid-cols-7 lg:gap-4  mt-5 items-center mx-auto">
+        <p class="font-normal md:block hidden text-sm text-[#313440]">
+            Входные двери
+        </p>
+        <p class="font-normal md:block hidden text-sm text-[#313440]">
+            Межкомнатные двери
+        </p>
+        <p class="lg:block hidden font-normal text-sm pl-10 text-[#313440]">
+            Фурнитура
+        </p>
+        <p class="pl-8 lg:block hidden font-normal text-sm text-[#313440]">
+            Оплата
+        </p>
+        <p class="lg:block hidden font-normal text-sm text-[#313440]">
+            Доставка и гарантия
+        </p>
+        <p class="md:block hidden font-normal pl-5 text-sm text-[#313440]">
+            О магазине
+        </p>
+        <div class="bg-white p-1 rounded-lg">
+            <!-- <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-[#BABCC3]"></i> -->
+            <input placeholder="Поиск">
+        </div>
+        <div class="md:hidden ">
+            <i class="fa-solid fa-bars text-[#292D32]"></i>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs flex  mt-5 items-center mx-auto">
+        <p class="font-normal text-sm text-[#7E8290]">
+            Главная
+        </p>
+        <i class="fa-solid fa-angle-right text-[#BABCC3]"></i>
+        <p class="font-normal text-sm text-[#7E8290]">
+            Каталог
+        </p>
+        <i class="fa-solid fa-angle-right text-[#BABCC3]"></i>
+        <p class="font-normal text-sm text-[#7E8290]">
+            Входные двери
+        </p>
+        <i class="fa-solid md:block  fa-angle-right text-[#BABCC3] hidden"></i>
+        <p class="font-normal md:block hidden text-sm text-[#313440]">
+            Cappuccino Veralinga 205*86 Правая. Выставочный образец
+        </p>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-5 items-center mx-auto">
+        <p class="font-semibold lg:text-3xl md:text-xl  text-lg text-[#313440]">
+            Cappuccino Veralinga 205*86 Правая. Выставочный образец
+        </p>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs md:flex mt-5  mx-auto">
+        <div class="text-center">
+            <img src="./img/image 9.png" alt="">
+            <p class="font-normal text-xs  text-[#7E8290]">
+                Изображение может незначительно отличаться от оригинала
+            </p>
+            <div class="flex justify-center mt-4 gap-2">
+                <p class="font-semibold text-base text-[#313440]">
+                    Инфо
+                </p>
+                <div class=" pl-4 bg-[#EAEBED]  rounded-full ">
+                    <i class="fa-solid fa-circle-check  text-[#0CB827]"></i>
+                </div>
+                <p class="font-semibold text-base text-[#313440]">
+                    Интерьер
+                </p>
+            </div>
+            <div class="flex gap-4 justify-center mt-5">
+                <div class="bg-[#D9D9D9] p-9"></div>
+                <div class="bg-[#D9D9D9] p-9"></div>
+                <div class="bg-[#D9D9D9] p-9"></div>
+            </div>
+        </div>
+        <div class="border">
+            <div class="flex gap-6 justify-between items-center">
+                <p class="font-normal text-xl text-[#313440]">
+                    Артикул: 082834234
+                </p>
+                <div class="flex gap-2">
+                    <i class="fa-solid fa-circle-check  text-[#0CB827]"></i>
+                    <p class="font-normal text-xs  text-[#313440]">
+                        В наличии
+                    </p>
+                </div>
+            </div>
+            <div class="flex border justify-between">
+                <div>
+                    <p class="font-normal text-xs text-[#313440]">
+                        Размер блока
+                    </p>
+
+                    <select class="border p-1 pr-20 rounded-lg" name="" id="Sart">
+                        <option value="Tanlang">800х2050мм</option>
+                        <option value="Stop">Stop</option>
+                        <option value="Start">Start</option>
+                    </select>
+                </div>
+                <div>
+                    <div class="flex gap-2 items-center">
+                        <i class="fa-solid fa-ghost text-[#DCDCDE] "></i>
+                        <p class="font-normal text-xs text-[#313440]">
+                            Как сделать замеры?
+                        </p>
+                    </div>
+                    <div class="border border-[#F85B18] mt-2 rounded-full p-1 ">
+                        <p class="font-normal text-xs text-[#313440]">
+                            Вызвать замерщика
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <p class="font-normal text-base text-[#7E8290]">
+                Внешняя отделка
+            </p>
+
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs md:flex justify-between  mt-5  mx-auto">
+        <p class="font-semibold lg:text-3xl text-2xl text-[#313440]">
+            Дополнительные работы и услуги
+        </p>
+        <div class="border border-[#F85B18] mt-2 hover:bg-[#F85B18]  rounded-full p-1 ">
+            <p class="font-normal text-xs px-4 hover:text-white text-[#313440]">
+                Полный прайс-лист
+            </p>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs md:grid grid-cols-4 gap-4 mt-5  mx-auto">
+        <div class="border px-3 border-[#EAEBED] pb-3 rounded-md">
+            <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                <i class="fa-solid fa-pen-to-square"></i>
+            </div>
+            <p class="font-semibold text-lg text-[#313440]">
+                Замер
+            </p>
+            <p class="font-normal text-sm text-[#313440]">
+                Бесплатно или от 300₽
+            </p>
+        </div>
+        <div class="border px-3 border-[#EAEBED] rounded-md">
+            <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <p class="font-semibold text-lg text-[#313440]">
+                Доставка и подъем
+            </p>
+            <p class="font-normal text-sm text-[#313440]">
+                от 600₽
+            </p>
+        </div>
+        <div class="border px-3 border-[#EAEBED] rounded-md">
+            <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                <i class="fa-solid fa-wrench"></i>
+            </div>
+            <p class="font-semibold text-lg text-[#313440]">
+                Монтаж
+            </p>
+            <p class="font-normal text-sm text-[#313440]">
+                50₽ за этаж
+            </p>
+        </div>
+        <div class="border px-3 border-[#EAEBED] rounded-md">
+            <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                <i class="fa-solid fa-hammer"></i>
+            </div>
+            <p class="font-semibold text-lg text-[#313440]">
+                Доп. работы
+            </p>
+            <p class="font-normal text-sm text-[#313440]">
+                35 различных позиций
+            </p>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-5  mx-auto">
+        <p class="font-semibold lg:text-3xl text-2xl text-[#313440]">
+            Обзор
+        </p>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl md:flex justify-between  max-w-2xs  mt-5  mx-auto">
+        <div>
+            <div class="bg-[#F4F4F5] lg:flex p-2 gap-27">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Тип коробки
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Открытый
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:flex  mt-2 p-2 gap-25">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Особенности:
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Стабильно точные геометрические показатели, которые <br> обеспечиваются высокой степенью
+                    автоматизации и <br> роботизации производства.
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:flex  mt-2 p-2 gap-20">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Отделка внутри:
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Декоративная панель с возможностью замены. Толщина 16 <br> мм, Экошпон, зеркало Reflex.
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:flex  mt-2 p-2 gap-17">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Отделка снаружи:
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Стальной лист с декоративным тиснением
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] flex  mt-2 p-2 gap-17">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Толщина коробки
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    129 мм
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] flex  mt-2 p-2 gap-22">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Толщина стали <br> короба
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    1,4 мм
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:flex  mt-2 p-2 gap-30">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Утепление
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Внутри полотна установлена конструкционная <br> теплоизоляционная панель SIP (Structural Insulated
+                    Panel), <br> которая не только обеспечивает необходимую <br> теплоизоляцию, но и придает
+                    дополнительную
+                    жесткость и <br> прочность дверному блоку
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] flex  mt-2 p-2 gap-15">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Толщина стали <br> полотна (снаружи/ <br>внутри)
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    1,2 / 0,0 мм
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] flex  mt-2 p-2 gap-13">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Ширина наличника
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    58 мм
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] flex  mt-2 p-2 gap-27">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Открывание
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    180˚
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:flex  mt-2 p-2 gap-27">
+                <p class="font-normal text-base  text-[#7E8290]">
+                    Эксцентрик:
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Двери укомплектованы эксцентриком, правильная <br> регулировка которого обеспечивает легкость
+                    открывания
+                    двери <br> и беспрепятственную работу замковых механизмов.
+                </p>
+            </div>
+            <p class="font-semibold lg:text-3xl lg:block hidden mt-8 text-2xl text-[#313440]">
+                Комплектация
+            </p>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-5 gap-37">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Петли
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    3 усиленные петли на опорном подшипнике
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-10">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Цилиндровый замок
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Крит 3Вк-7РМ-004 (Россия 4-й класс)
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-14">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Сувальдный замок
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Гардиан 20.01 (Россия, 4-й класс)
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-32">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Цилиндр
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    K/B Крит Хром
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-16">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Ночная задвижка
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Есть
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-37">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Ручка
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Крит 6690 Хром
+                </p>
+            </div>
+            <div class="bg-[#F4F4F5] lg:block hidden flex p-2 mt-2 gap-35">
+                <p class="font-normal text-base text-[#7E8290]">
+                    Глазок
+                </p>
+                <p class="text-[#313440]  font-normal text-base">
+                    Панорамный
+                </p>
+            </div>
+        </div>
+        <div>
+            <p class="font-normal lg:block hidden text-base text-[#313440]">
+                Стальной дверной блок премиального <br> класса с двухсистемным перекодируемым <br> замком и цилиндром
+                Kale
+                (высшего класса). <br> Поставляется с правым и левым <br> открыванием наружу.
+            </p>
+            <p class="font-normal lg:block hidden text-base text-[#313440] mt-5">
+                Выставочный образец в хорошем <br> состоянии. <br>
+                Нет 1-го контура уплотнителя снизу. <br>
+                Дверь можно забрать самовывозом <span class="text-[#F85B18]">в <br> салоне на Таганке.</span>
+            </p>
+            <p class="font-semibold lg:block hidden text-xl text-[#313440] mt-8">
+                Скачать документацию
+            </p>
+            <div class="flex lg:block hidden lg:block hidden gap-2 mt-2">
+                <!-- <i class="fa-solid fa-file-pdf text-[#D40000] py-3"></i> -->
+                <img src="/img/image 12 (Traced).png" alt="">
+                <div>
+                    <p class="font-normal text-base text-[#313440]">
+                        Обрамление проема для стальных дверей
+                    </p>
+                    <p class="font-normal text-xs text-[#7E8290]">
+                        PDF, 1.1MB
+                    </p>
+                </div>
+            </div>
+            <div class="flex gap-2 mt-2">
+                <!-- <i class="fa-solid fa-file-pdf text-[#D40000] py-3"></i> -->
+                <img src="/img/image 12 (Traced).png" alt="">
+                <div>
+                    <p class="font-normal text-base text-[#313440]">
+                        Обрамление проема для стальных дверей
+                    </p>
+                    <p class="font-normal text-xs text-[#7E8290]">
+                        PDF, 1.1MB
+                    </p>
+                </div>
+            </div>
+            <iframe width="400" height="300" src="https://www.youtube.com/embed/lp9j0ztlk_o?si=twWokyGptdMIj9oK"
+                title="YouTube video player" class="mt-4 rounded-sm" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <p class="font-normal text-xs text-[#7E8290] mt-4">
+                Производитель оставляет за собой право изменять <br> комплектацию и конструкцию, не ухудшающие <br>
+                эксплуатационные характеристики изделий, без <br> предварительного уведомления.
+            </p>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-10  mx-auto">
+        <p class="font-semibold lg:text-3xl text-2xl text-[#313440]">
+            Вам пригодится
+        </p>
+    </div>
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs grid lg:grid-cols-5 grid md:grid-cols-2 gap-2 mt-5  mx-auto">
+        <div class="border flex pb-3 border-[#EAEBED] rounded-xl justify-center">
+            <div>
+                <img src="./img/image 7.png" alt="">
+                <p class="font-normal text-base text-[#313440]">
+                    Ручки на розетке
+                </p>
+            </div>
+        </div>
+        <div class="border pb-3 border-[#EAEBED] rounded-xl flex justify-center">
+            <div>
+                <img src="./img/image 7 (1).png" alt="">
+                <p class="font-normal text-base text-[#313440]">
+                    Ручка на планке
+                </p>
+            </div>
+        </div>
+        <div class="border pb-3 border-[#EAEBED] rounded-xl flex justify-center">
+            <div>
+                <img src="./img/image 7 (2).png" alt="">
+                <p class="font-normal text-base text-[#313440]">
+                    Ручки-кнобы
+                </p>
+            </div>
+        </div>
+        <div class="border pb-3 border-[#EAEBED] rounded-xl flex justify-center">
+            <div>
+                <img src="./img/image 7 (3).png">
+                <p class="font-normal text-base text-[#313440]">
+                    Ручки скобы
+                </p>
+            </div>
+        </div>
+        <div class="border pb-3 border-[#EAEBED] rounded-xl flex justify-center">
+            <div>
+                <img src="./img/image 7 (4).png" alt="">
+                <p class="font-normal text-base text-[#313440]">
+                    Замки врезные
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-[#F4F4F5] pb-10">
+        <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-10  mx-auto">
+            <p class="font-semibold lg:text-3xl text-2xl pt-10 text-[#313440]">
+                Похожие товары
+            </p>
+        </div>
+        <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-10 md:flex md:gap-10 lg:justify-between mx-auto">
+            <div class="bg-white rounded-lg p-3">
+                <img src="./img/image 9 (1).png" alt="">
+                <p class="font-normal text-base mt-1 text-[#313440]">
+                    Экошпон антивандальный 5С Венге черное <br> стекло
+                </p>
+                <div class="flex mt-2 gap-2">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img class="lg:block hidden" src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <div class="border p-2 py-3 rounded-lg border-[#F85B18]">
+                        <p class="font-normal text-base text-[#313440]">
+                            +15
+                        </p>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <p class="font-normal text-base text-[#313440]">
+                        15 500 ₽
+                    </p>
+                    <i class="fa-solid fa-cart-shopping text-[#DADBDE]"></i>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg p-3">
+                <img src="./img/image 9 (1).png" alt="">
+                <p class="font-normal text-base mt-1 text-[#313440]">
+                    Экошпон антивандальный 5С Венге черное <br> стекло
+                </p>
+                <div class="flex mt-2 gap-2">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img class="lg:block hidden" src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <div class="border p-2 py-3 rounded-lg border-[#F85B18]">
+                        <p class="font-normal text-base text-[#313440]">
+                            +15
+                        </p>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <p class="font-normal text-base text-[#313440]">
+                        15 500 ₽
+                    </p>
+                    <i class="fa-solid fa-cart-shopping text-[#DADBDE]"></i>
+                </div>
+            </div>
+            <div class="lg:block hidden bg-white rounded-lg p-3">
+                <img src="./img/image 9 (1).png" alt="">
+                <p class="font-normal text-base mt-1 text-[#313440]">
+                    Экошпон антивандальный 5С Венге черное <br> стекло
+                </p>
+                <div class="flex mt-2 gap-2">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <img src="./img/Rectangle 575.png">
+                    <div class="border p-2 py-3 rounded-lg border-[#F85B18]">
+                        <p class="font-normal text-base text-[#313440]">
+                            +15
+                        </p>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center mt-3">
+                    <p class="font-normal text-base text-[#313440]">
+                        15 500 ₽
+                    </p>
+                    <i class="fa-solid fa-cart-shopping text-[#DADBDE]"></i>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center ">
+            <div class="inline-block">
+                <div class="mt-10">
+                    <div class="flex px-4 bg-[#E0E0E2] justify-center p-2 rounded-full gap-10">
+                        <p>
+                            до 10 000 ₽
+                        </p>
+                        <p>
+                            |
+                        </p>
+                        <p>
+                            от 10 000 до 20 000 ₽
+                        </p>
+                        <p>
+                            |
+                        </p>
+                        <p>
+                            от 20 000 ₽
+                        </p>
+                        <p>
+                            |
+                        </p>
+                        <div class="border border-[#F85B18] hover:bg-[#F85B18]  rounded-full p-1 ">
+                            <p class="font-normal text-xs px-4 hover:text-white text-[#313440]">
+                                Перейти в каталог
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs  mt-10  mx-auto">
+        <p class="font-semibold lg:text-3xl text-2xl  text-[#313440]">
+            Фото магазина
+        </p>
+        <div class="flex justify-between mt-5">
+            <div>
+                <img src="./img/Rectangle 33.png">
+                <img class="mt-7" src="./img/Rectangle 36.png">
+            </div>
+            <div>
+                <img src="./img/Rectangle 32.png">
+            </div>
+            <div>
+                <img src="./img/Rectangle 33.png">
+                <img class="mt-7" src="./img/Rectangle 36.png">
+            </div>
+        </div>
+        <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs md:grid grid-cols-4 gap-4 mt-5  mx-auto">
+            <div class="border px-3 border-[#EAEBED] rounded-md">
+                <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <p class="font-semibold text-lg mt-2 text-[#313440]">
+                    Доставка и установка
+                </p>
+                <p class="font-normal text-sm mt-1 text-[#313440]">
+                    Доставка, подъём и установка <br> двери осуществляется нашими <br> специалистами.
+                </p>
+            </div>
+            <div class="border px-3 border-[#EAEBED] rounded-md">
+                <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <p class="font-semibold mt-2 text-lg text-[#313440]">
+                    Гарантия
+                </p>
+                <p class="font-normal mt-1 text-sm text-[#313440]">
+                    Гарантия составляет 18 месяцев с <br> момента покупки.
+                </p>
+            </div>
+            <div class="border px-3 border-[#EAEBED] rounded-md">
+                <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                    <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <p class="font-semibold text-lg mt-2 text-[#313440]">
+                    Как купить?
+                </p>
+                <p class="font-normal text-sm mt-1 text-[#313440]">
+                    Приобрести понравившуюся вам <br> дверь, можно приехав в наш магазин, <br> либо позвонив и вызвав
+                    замерщика
+                    <br> для снятия замеров и оформления заказа.
+                </p>
+            </div>
+            <div class="border px-3 border-[#EAEBED] rounded-md">
+                <div class="bg-[#313440] mt-2 p-2 rounded-full inline-block text-white">
+                    <i class="fa-solid fa-credit-card"></i>
+                </div>
+                <p class="font-semibold text-lg mt-2 text-[#313440]">
+                    Оплата
+                </p>
+                <p class="font-normal text-sm mt-1 text-[#313440]">
+                    Оплата возможна наличными и <br> картой. Для юридических лиц <br> возможна также оплата по
+                    безналичному
+                    расчету.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="bg-[#EDEEEF] mt-30">
+        <div class="lg:max-w-7xl md:max-w-2xl flex gap-40 max-w-2xs  mt-10  mx-auto">
+            <div>
+                <img class="-mt-10" src="./img/image 4 (2).png" alt="">
+            </div>
+            <div class="mt-30">
+                <p class="font-semibold text-3xl  text-[#313440]">
+                    Пригласите специалиста на замер!
+                </p>
+                <p class="font-normal mt-2 text-md text-[Text/500]">
+                    Замер и консультации <span class="text-[#25BB18]">бесплатно.</span>
+                </p>
+                <div class="bg-white mt-5 px-4 pb-5 rounded-lg p-2">
+                    <p class="font-semibold text-xl  text-[#313440]">
+                        Заполните форму
+                    </p>
+                    <p class="font-normal mt-7 text-md text-[#313440]">
+                        Напишите свое имя
+                    </p>
+                    <input class="border p-1 mt-2 rounded-md border-[#BABCC3] lg:pr-60" type="text"
+                        placeholder="Евгений Сергеевич">
+                    <p class="font-normal mt-7 text-md text-[#313440]">
+                        Контактный телефон
+                    </p>
+                    <input class="border p-1 mt-2 rounded-md border-[#BABCC3] lg:pr-60" type="text"
+                        placeholder="+7 (924) 608-42-44">
+                    <div class="flex gap-2">
+                        <input class="items-center p-1" type="checkbox">
+                        <p class="font-normal mt-5 text-sm text[#313440]">
+                            Нажимая на кнопку, вы даете согласие на обработку персональных <br> данных и соглашаетесь c
+                            политикой конфиденциальности
+                        </p>
+                    </div>
+                    <div class="border border-[#F85B18] hover:bg-[#F85B18] mt-5 rounded-full p-1">
+                        <p class="font-normal text-lg justify-center flex hover:text-white text-[#313440]">
+                            Связаться со мной
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs flex justify-between mt-5  mx-auto">
+        <div>
+            <p class="font-semibold text-2xl text-[#313440]">
+                Отзывы о нас
+            </p>
+        </div>
+        <div>
+            <i class="fa-solid fa-circle-chevron-left text-[#F85B18]"></i>
+            <i class="fa-solid fa-circle-chevron-right text-[#F85B18]"></i>
+        </div>
+    </div>
+
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs grid md:grid-cols-2 gap-4 mt-5  mx-auto">
+        <div class="flex gap-2 border border-[#EAEBED] p-2 rounded-lg items-center ">
+            <img class="-mt-40" src="./img/Ellipse 6.png">
+            <div class="px-4">
+                <i class="fa-solid fa-star text-[#FFBE17] "></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star-half text-[#FFBE17]"></i>
+                <p class="font-bold text-base text-[#313440]">
+                    Максим Александрович
+                </p>
+                <p class="font-normal text-base mt-3 text-[#313440]">
+                    Хороший магазин, большой выбор, <br> приветливые сотрудники. Покупали двери <br> в новую квартиру в
+                    ЖК "Бейкер
+                    стрит". <br> Качеством остались очень довольны. <br> Хочется выразить благодарность <br> менеджеру
+                    Сергею за помощь
+                    в выборе <br> дверей и фурнитуры, а также за
+                </p>
+            </div>
+        </div>
+        <div class="flex gap-2 border border-[#EAEBED] p-2 rounded-lg items-center ">
+            <img class="-mt-40" src="./img/Ellipse 6 (1).png">
+            <div class="px-4">
+                <i class="fa-solid fa-star text-[#FFBE17] "></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star text-[#FFBE17]"></i>
+                <i class="fa-solid fa-star-half text-[#FFBE17]"></i>
+                <p class="font-bold text-base text-[#313440]">
+                    Ирина
+                </p>
+                <p class="font-normal text-base mt-3 text-[#313440]">
+                    Рекомендую данный магазин! Искала <br> подходящие по дизайну двери в новую <br> квартиру, благодаря
+                    большому
+                    выбору <br> наконец нашла. Менеджер <br> проконсультировал по всем моим <br> вопросам. Заказывала
+                    доставку с
+                    <br> установкой, все привезли, сделали <br> быстро и качественно!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-[#313440] mt-20">
+        <div class="flex justify-between">
+            <div class="p-20 ">
+                <p class="font-semibold text-3xl text-[#FFFFFF]">
+                    Как с нами связаться
+                </p>
+                <div class="lg:block lg:flex mt-10 hidden items-center gap-2">
+                    <div class="bg-[#F85B18] inline-block rounded-full p-1 px-1.5">
+                        <i class="fa-solid fa-phone text-[#FFFFFF]"></i>
+                    </div>
+                    <div>
+                        <p class="font-normal text-sm  text-[#7E8290]">
+                            Звоните прямо сейчас:
+                        </p>
+                        <p class="font-semibold text-xl  text-white">
+                            +7 (844) 225-03-00
+                        </p>
+                    </div>
+                </div>
+                <div class="lg:flex lg:block mt-5 hidden items-center gap-2">
+                    <div class="bg-[#F85B18] inline-block rounded-full p-1 px-1.5">
+                        <i class="fa-solid fa-location-dot text-white"></i>
+                    </div>
+                    <div>
+                        <p class="font-normal text-sm  text-[#F85B18]">
+                            Адрес
+                        </p>
+                        <p class="font-normal text-lg  text-white">
+                            Волгоград, ул. Канунникова 6/1
+                        </p>
+                    </div>
+                </div>
+                <div class="lg:flex lg:block mt-5 hidden items-center gap-2">
+                    <div class="bg-[#F85B18] inline-block rounded-full p-1 px-1.5">
+                        <i class="fa-solid fa-clock text-white"></i>
+                    </div>
+                    <div>
+                        <p class="font-normal text-sm  text-[#F85B18]">
+                            Режим работы:
+                        </p>
+                        <p class="font-normal text-lg  text-white">
+                            ежедневно 9:00 - 19:00
+                        </p>
+                    </div>
+                </div>
+                <div class="px-8">
+                    <p class="font-normal mt-10 text-[#7E8290] text-xs">
+                        Политика конфиденциальности
+                    </p>
+                    <p class="font-normal mt-2 text-[#7E8290] text-xs">
+                        Пользовательское соглашение
+                    </p>
+                    <div class="flex gap-3 mt-12">
+                        <i class="fa-brands fa-facebook fa-lg text-[#0077FF]"></i>
+                        <i class="fa-brands fa-vk fa-lg text-[#0077FF]"></i>
+                        <i class="fa-brands fa-youtube fa-lg" style="color: rgb(246, 0, 22);"></i>
+                        <i class="fa-brands fa-instagram fa-lg text-white"></i>
+                        <i class="fa-brands fa-square-odnoklassniki fa-lg text-[#FF7E00]"></i>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <iframe class="lg:block hidden"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2089.965129611849!2d64.41783061547696!3d39.76236727290777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f50060d1c5c0027%3A0xf76b636757c475a5!2sBukhara%20State%20University!5e1!3m2!1sen!2s!4v1774585400210!5m2!1sen!2s"
+                    width="800" height="550" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+
+    </div>
+    <div class="lg:max-w-7xl md:max-w-2xl max-w-2xs flex justify-between items-center mt-5  mx-auto">
+        <p class="text-[#7E8290] font-normal text-sm">
+            © 2005-2022. Интернет магазин фабрики дверей «Дверь.рф». Входные и <span class="text-[#F85B18]">межкомнатные
+                двери от <br>
+                производителя</span> .Материалы сайта защищены законом РФ об авторских и смежных правах. <br>
+            Копирование запрещено. <span class="text-[#F85B18]">Сайт
+                не является договором оферты</span>
+        </p>
+        <img src="./img/Frame 2.png" alt="">
+    </div>
+</body>
+
+</html>
